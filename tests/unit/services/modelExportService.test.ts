@@ -3,7 +3,8 @@ import { ParsedMd2, ParsedMd3 } from '@/src/services/pakService';
 
 describe('ModelExportService', () => {
   describe('MD2 Export', () => {
-    it('should export MD2 frame to OBJ', (done) => {
+    it('should export MD2 frame to OBJ', () => new Promise<void>((resolve, reject) => {
+      const done = (error?: unknown) => (error ? reject(error) : resolve());
       const mockMd2: ParsedMd2 = {
         type: 'md2',
         animations: [],
@@ -64,11 +65,12 @@ describe('ModelExportService', () => {
         }
       };
       reader.onerror = () => done(new Error('FileReader error'));
-    });
+    }));
   });
 
   describe('MD3 Export', () => {
-    it('should export MD3 frame to OBJ', (done) => {
+    it('should export MD3 frame to OBJ', () => new Promise<void>((resolve, reject) => {
+      const done = (error?: unknown) => (error ? reject(error) : resolve());
       const mockMd3: ParsedMd3 = {
         type: 'md3',
         model: {
@@ -118,6 +120,6 @@ describe('ModelExportService', () => {
         }
       };
       reader.onerror = () => done(new Error('FileReader error'));
-    });
+    }));
   });
 });
