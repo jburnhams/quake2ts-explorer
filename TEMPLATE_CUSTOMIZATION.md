@@ -63,7 +63,7 @@ Then update `src/App.tsx` with your own component.
 
 ### 5. Configure CI/CD
 
-- [ ] Review `.github/workflows/node.js.yml`
+- [ ] Review `.github/workflows/ci.yml`
 - [ ] Update branch names if not using `main`
 - [ ] Add deployment steps if needed
 - [ ] Configure secrets in GitHub repository settings
