@@ -5,7 +5,7 @@
   "type": "module",
   "description": "A web application to explore and view Quake II PAK file contents using quake2ts",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=26"
   },
   "scripts": {
     "generate-manifest": "node scripts/generate-pak-manifest.js",
